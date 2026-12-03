@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Adopt A Cat - Humble Homing Adoption Agency</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Humble Homing Adoption Agency</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="adopt.html">Adoption form</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="form-section">
+                <h2>Adoption Form</h2>
+                <p>Please fill out the form below to apply for adopting a cat.</p>
+
+                <form action="#" method="post">
+                    <label for="fullName">Full Name:</label>
+                    <input type="text" id="fullName" name="name" required placeholder="Enter your full name">
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="Enter your email">
+
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+
+                    <label for="address">Address:</label>
+                    <textarea id="address" name="address" required placeholder="Enter your address"></textarea>
+
+                    <label for="cat-choice">Which cat are you interested in adopting?</label>
+                    <select id="cat-choice" name="cat-choice" required>
+                        <option value="">Select a cat</option>
+                        <option value="josie">Josie</option>
+                        <option value="nacho">Nacho</option>
+                        <option value="sweetie">Sweetie</option>
+                    </select>
+
+                    <label for="experience">Do you have experience with cats?</label>
+                    <textarea id="experience" name="experience"></textarea>
+
+                    <button type="submit">Submit Application</button>
+                </form>
+                <p id="idformMessage" class="feedback"></p>
+            </section>
+        </main>
+
+        <footer>
+            &copy; 2026 Humble Homing Adoption Agency. All rights reserved.
+        </footer>
+    </body>
+</html>
+<script src="script.js"></script>

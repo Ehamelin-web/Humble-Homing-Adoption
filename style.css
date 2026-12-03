@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;     
+}
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    justify-content: space-between;
+}
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    margin-left: 15px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    background-color: #45a049;
+}
+nav a:hover {
+    background-color: #3e8e41;
+}
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+}
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.card {
+    border: 2px solid black;
+    border-radius: 8px;
+    overflow: hidden;
+    width: calc(33.333% - 20px);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+th { 
+    background-color: #4CAF50;
+    color: white;
+}
+form { 
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+}
+input, select, button {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+button:hover {
+    background-color: #45a049;
+}
+.feedback {
+    font-weight: bold;
+    margin-top: 10px;
+    color: #4CAF50;
+}
+@media (max-width: 768px) {
+    .gallery {
+        flex-direction: column;
+    }
+    header {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    .card {
+        width: 100%;
+    }
+}
